@@ -1,0 +1,3 @@
+controller,kp,ki,kd,filter_time_s,final_speed_rad_s,final_error_rad_s,startup_overshoot_percent,post_load_dip_percent,recovery_time_s,final_voltage_V,final_2s_max_abs_error_rad_s,tracking_check
+PI: Kd = 0,20.0,20.0,0.0,0.02,0.9999999961904551,3.809544901756112e-09,0.0,15.527356730302444,2.0999999999999996,10.00999998391428,1.9863196198954824e-08,PASS
+PID: Kd = 2,20.0,20.0,2.0,0.02,0.9999999991314088,8.685911989658734e-10,0.0,12.722321101465528,2.09,10.009999996626714,5.3357563922773465e-09,PASS
