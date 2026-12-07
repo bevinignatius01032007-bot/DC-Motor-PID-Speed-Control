@@ -1,0 +1,3 @@
+controller,final_speed_rad_s,final_error_rad_s,startup_overshoot_percent,minimum_speed_after_load_rad_s,recovery_time_s,final_voltage_V,final_2s_max_abs_error_rad_s,tracking_check
+P only,0.5998000666444517,0.40019993335554827,0.0,0.5285727103131698,Not recovered,8.003998667110965,0.40019993335554827,FAIL
+PI,0.9999999905311082,9.468891781772015e-09,0.0,0.8635229030077566,2.2249999999999996,12.009999946662578,4.508302098304995e-08,PASS

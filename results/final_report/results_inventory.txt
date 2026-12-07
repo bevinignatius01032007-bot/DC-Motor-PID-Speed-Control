@@ -1,0 +1,36 @@
+SUMMARY FILES COLLECTED
+
+load_performance_summary.csv: 2 rows
+pi_vs_pid_summary.csv: 3 rows
+robustness\higher_friction\pi_vs_pid_summary.csv: 2 rows
+robustness\higher_inertia\pi_vs_pid_summary.csv: 2 rows
+robustness\lower_friction\pi_vs_pid_summary.csv: 2 rows
+robustness\lower_inertia\pi_vs_pid_summary.csv: 2 rows
+robustness\nominal\pi_vs_pid_summary.csv: 2 rows
+speed_validation_0.5\pi_vs_pid_summary.csv: 2 rows
+speed_validation_1\pi_vs_pid_summary.csv: 2 rows
+speed_validation_1.5\pi_vs_pid_summary.csv: 2 rows
+verification_summary.csv: 4 rows
+
+AVAILABLE PNG GRAPHS
+
+load_test_comparison.png
+open_loop_response.png
+pi_control_comparison.png
+pi_vs_pid_comparison.png
+proportional_comparison.png
+robustness\higher_friction\pi_vs_pid_comparison.png
+robustness\higher_inertia\pi_vs_pid_comparison.png
+robustness\lower_friction\pi_vs_pid_comparison.png
+robustness\lower_inertia\pi_vs_pid_comparison.png
+robustness\nominal\pi_vs_pid_comparison.png
+speed_validation_0.5\pi_vs_pid_comparison.png
+speed_validation_1\pi_vs_pid_comparison.png
+speed_validation_1.5\pi_vs_pid_comparison.png
+verification_comparison.png
+
+NOTES
+- Rows are copied from existing summaries.
+- Metrics are not recalculated or normalized.
+- Blank fields mean that a source summary did not provide that metric.
+- Some experiments may overlap; do not treat duplicate runs as independent evidence.
